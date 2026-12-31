@@ -1,0 +1,9 @@
+{
+  "name": "tankops-vitrine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Vitrine do TankOps: amostras de código e documentação",
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test \"samples/**/*.test.ts\"" }
+}
